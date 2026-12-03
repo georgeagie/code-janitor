@@ -1,10 +1,9 @@
 name: code-janitor
 channels:
-  - defaults
+  - conda-forge
 dependencies:
   - python=3.11
   - google-generativeai
   - rich
   - python-dotenv
   - libcst
-prefix: /Users/georgeagie/miniconda3/envs/code-janitor
